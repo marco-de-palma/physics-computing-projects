@@ -8,6 +8,11 @@ The experiment involved recording pendulum oscillations at different plate thick
 
 Python and CSV files are included. Most CSV files record the pendulum's horizontal displacement against time and are in the format '[number of plates]#[trial]'.
 
+## Prerequisites
+
+* Python 3
+* Python packages: numpy, matplotlib, os, glob, pandas, scipy.
+
 ## Method
 
 The Python analysis extracts damping parameters from the experimental data and examines their relationship with aluminium plate thickness. The results are compared with the theoretical model.
