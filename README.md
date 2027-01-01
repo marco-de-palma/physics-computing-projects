@@ -8,7 +8,7 @@ This repository contains three projects exploring applications of physics, mathe
 
 **[View project](./optical-quantum-simulator/)**
 
-An independently developed optical simulator using classical polarisation optics to reproduce selected single-qubit state transformations. The apparatus combines a laser, polarising filters, a repurposed LCD panel and a photodiode with Raspberry Pi-based data acquisition and Python analysis.
+An independently developed optical simulator using classical polarisation optics to reproduce single-qubit state transformations. The apparatus combines a laser, polarising filters, a salvaged, programmable LCD panel and a photodiode with Raspberry Pi-based data acquisition and Python analysis.
 
 The project also includes numerical simulations of the Schrödinger equation, comparing different integration methods with an analytical solution.
 
@@ -22,4 +22,4 @@ An investigation into the relationship between aluminium plate thickness and the
 
 **[View project](./dijkstra-drone-pathfinding/)**
 
-The development of a software application for energy-efficient drone route planning in three-dimensional environments. It adapts Dijkstra's algorithm to minimise energy expenditure rather than geometric distance, incorporating wind conditions, a physical energy-cost model and battery constraints.
+A software application for energy-efficient drone route planning in three-dimensional environments. It adapts Dijkstra's algorithm to minimise energy expenditure rather than geometric distance, incorporating altitude-dependent wind conditions, a physical energy-cost model and battery constraints.
